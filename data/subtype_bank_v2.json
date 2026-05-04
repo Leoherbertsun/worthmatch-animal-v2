@@ -1,0 +1,3006 @@
+{
+  "name": "WorthMatch ABTI v2 focused subtype bank",
+  "scope": "post-login focused subtype simulation",
+  "note": "Only high-value main classes open subtype tests in this MVP. Lower-frequency animals keep the main-class result and are not forced into weak subtypes.",
+  "scaleOptions": [
+    {
+      "value": -2,
+      "label": "更像 A"
+    },
+    {
+      "value": -1,
+      "label": "有点像 A"
+    },
+    {
+      "value": 0,
+      "label": "都差不多"
+    },
+    {
+      "value": 1,
+      "label": "有点像 B"
+    },
+    {
+      "value": 2,
+      "label": "更像 B"
+    }
+  ],
+  "axisOrder": [
+    "attach",
+    "expression",
+    "pace",
+    "goal",
+    "social",
+    "play"
+  ],
+  "enabledFamilyIds": [
+    "cat",
+    "dog",
+    "rabbit",
+    "horse",
+    "sheep",
+    "cow",
+    "bear",
+    "penguin",
+    "bird",
+    "fox"
+  ],
+  "families": [
+    {
+      "familyId": "cat",
+      "familyName": "猫系",
+      "tier": "S",
+      "image": "./assets/animals/transparent/cat/cat_hero_transparent.png",
+      "axes": {
+        "attach": "贴贴/独立",
+        "expression": "直白/含蓄",
+        "pace": "宅家/巡游",
+        "goal": "感受/推进",
+        "social": "小圈/多人",
+        "play": "矜持/调皮"
+      },
+      "subtypes": [
+        {
+          "id": "cat_ragdoll",
+          "name": "布偶",
+          "keywords": [
+            "软乎乎",
+            "会贴贴",
+            "安全感"
+          ],
+          "summary": "温柔黏人、情绪稳定，适合慢慢熟起来后互相安放的关系。",
+          "image": "./assets/subtype_heroes/transparent/cat_ragdoll_hero_transparent.png",
+          "vector": {
+            "attach": 1.8,
+            "expression": 0.7,
+            "pace": -1,
+            "goal": -1,
+            "social": -0.5,
+            "play": 0.7
+          }
+        },
+        {
+          "id": "cat_siamese",
+          "name": "暹罗",
+          "keywords": [
+            "话很多",
+            "高回应",
+            "黏人"
+          ],
+          "summary": "表达直接、存在感强，喜欢把喜欢和不满都清楚说出来。",
+          "image": "./assets/subtype_heroes/transparent/cat_siamese_hero_transparent.png",
+          "vector": {
+            "attach": 1.2,
+            "expression": 1.8,
+            "pace": 0.8,
+            "goal": 0.1,
+            "social": 0.8,
+            "play": 1.2
+          }
+        },
+        {
+          "id": "cat_maine_coon",
+          "name": "缅因",
+          "keywords": [
+            "大只可靠",
+            "成熟",
+            "陪伴感"
+          ],
+          "summary": "外表稳、内心暖，关系里既有保护感，也愿意一起开阔探索。",
+          "image": "./assets/subtype_heroes/transparent/cat_maine_coon_hero_transparent.png",
+          "vector": {
+            "attach": 0.8,
+            "expression": 0.6,
+            "pace": 0.5,
+            "goal": 0.9,
+            "social": 0.5,
+            "play": 0.6
+          }
+        },
+        {
+          "id": "cat_british_shorthair",
+          "name": "英短",
+          "keywords": [
+            "淡定",
+            "慢热",
+            "舒服"
+          ],
+          "summary": "不急着表达，但会用稳定出现和日常细节证明在意。",
+          "image": "./assets/subtype_heroes/transparent/cat_british_shorthair_hero_transparent.png",
+          "vector": {
+            "attach": 0.1,
+            "expression": -0.6,
+            "pace": -1.2,
+            "goal": -0.4,
+            "social": -0.7,
+            "play": -0.2
+          }
+        },
+        {
+          "id": "cat_li_hua",
+          "name": "狸花",
+          "keywords": [
+            "机灵",
+            "会观察",
+            "行动派"
+          ],
+          "summary": "聪明灵活，有自己的判断，喜欢有一点野趣和自由度的相处。",
+          "image": "./assets/subtype_heroes/transparent/cat_li_hua_hero_transparent.png",
+          "vector": {
+            "attach": -0.4,
+            "expression": 0.3,
+            "pace": 1.4,
+            "goal": 0.8,
+            "social": -0.2,
+            "play": 1.4
+          }
+        },
+        {
+          "id": "cat_black_cat",
+          "name": "黑猫",
+          "keywords": [
+            "神秘",
+            "审美",
+            "边界感"
+          ],
+          "summary": "气质安静、有分寸，熟了之后才露出柔软和幽默。",
+          "image": "./assets/subtype_heroes/transparent/cat_black_cat_hero_transparent.png",
+          "vector": {
+            "attach": -0.8,
+            "expression": -1.1,
+            "pace": 0.2,
+            "goal": 0.5,
+            "social": -1,
+            "play": 0.4
+          }
+        },
+        {
+          "id": "cat_orange_tabby",
+          "name": "橘猫",
+          "keywords": [
+            "热乎",
+            "好相处",
+            "快乐"
+          ],
+          "summary": "亲切、松弛、好接近，擅长把关系过成有饭有笑的日常。",
+          "image": "./assets/subtype_heroes/transparent/cat_orange_tabby_hero_transparent.png",
+          "vector": {
+            "attach": 1.5,
+            "expression": 1.2,
+            "pace": 0.4,
+            "goal": -1,
+            "social": 1.1,
+            "play": 1.6
+          }
+        },
+        {
+          "id": "cat_russian_blue",
+          "name": "俄罗斯蓝猫",
+          "keywords": [
+            "冷静",
+            "慢热",
+            "高级感"
+          ],
+          "summary": "谨慎克制、很吃信任，适合安静但稳定的深度陪伴。",
+          "image": "./assets/subtype_heroes/transparent/cat_russian_blue_hero_transparent.png",
+          "vector": {
+            "attach": -1.1,
+            "expression": -1.3,
+            "pace": -0.7,
+            "goal": 0.6,
+            "social": -1.4,
+            "play": -0.4
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "cat_SQ01",
+          "sceneId": "cat_SQ01",
+          "a": "刚认识时我会先保持一点猫猫距离，观察对方稳不稳定。",
+          "b": "只要氛围舒服，我会很快开始贴近、分享和撒娇。",
+          "impacts": [
+            {
+              "weight": 1.1,
+              "axis": "attach",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "cat_SQ02",
+          "sceneId": "cat_SQ02",
+          "a": "我更常用陪在旁边、记住细节来表达喜欢。",
+          "b": "我会直接把想你、喜欢你、需要你说出来。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "cat_SQ03",
+          "sceneId": "cat_SQ03",
+          "a": "理想约会更像窝在熟悉空间里，灯光舒服、有吃有喝。",
+          "b": "理想约会更像去新店、夜路、展览或城市角落巡游。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "cat_SQ04",
+          "sceneId": "cat_SQ04",
+          "a": "关系里我更看重舒服和被理解，目标可以慢慢来。",
+          "b": "关系里我会在意一起变好，最好有一点共同推进。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "cat_SQ05",
+          "sceneId": "cat_SQ05",
+          "a": "我更适合一对一熟人局，被太多人围着会想躲。",
+          "b": "我可以自然进入热闹局，也会享受被大家回应。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "social",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "cat_SQ06",
+          "sceneId": "cat_SQ06",
+          "a": "我在喜欢的人面前也会保留一点矜持和体面。",
+          "b": "熟了以后我会明显变得搞怪、黏人、很会找乐子。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "cat_SQ07",
+          "sceneId": "cat_SQ07",
+          "a": "被突然推进关系时，我会先想确认边界和安全感。",
+          "b": "如果对方给足回应，我会顺势进入更亲密的节奏。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -0.9,
+              "b": 0.9
+            },
+            {
+              "weight": 0.4,
+              "axis": "expression",
+              "a": -0.3,
+              "b": 0.5
+            }
+          ]
+        },
+        {
+          "id": "cat_SQ08",
+          "sceneId": "cat_SQ08",
+          "a": "我喜欢对方懂我的安静，不需要一直找话题。",
+          "b": "我喜欢对方能接住我的话头，互动越有来回越开心。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -0.8,
+              "b": 0.9
+            },
+            {
+              "weight": 0.5,
+              "axis": "play",
+              "a": -0.2,
+              "b": 0.5
+            }
+          ]
+        },
+        {
+          "id": "cat_SQ09",
+          "sceneId": "cat_SQ09",
+          "a": "我会被有审美、有分寸、不过度打扰的人吸引。",
+          "b": "我会被热乎、好笑、主动把我带进生活的人吸引。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "social",
+              "a": -0.7,
+              "b": 0.8
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.3,
+              "b": 0.8
+            }
+          ]
+        },
+        {
+          "id": "cat_SQ10",
+          "sceneId": "cat_SQ10",
+          "a": "我的猫系核心更像安静、慢热、只给少数人看见。",
+          "b": "我的猫系核心更像亲近、好奇、会把生活过得有声有色。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -0.6,
+              "b": 0.8
+            },
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -0.4,
+              "b": 0.7
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.3,
+              "b": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "familyId": "dog",
+      "familyName": "犬系",
+      "tier": "S",
+      "image": "./assets/animals/transparent/dog/dog_hero_transparent.png",
+      "axes": {
+        "attach": "陪伴/自主",
+        "expression": "直白/含蓄",
+        "pace": "安稳/运动",
+        "goal": "陪伴/任务",
+        "social": "小圈/多人",
+        "play": "认真/玩乐"
+      },
+      "subtypes": [
+        {
+          "id": "dog_golden_retriever",
+          "name": "金毛",
+          "keywords": [
+            "温暖",
+            "可靠",
+            "大太阳"
+          ],
+          "summary": "稳定温暖、回应慷慨，擅长把人照顾得很安心。",
+          "image": "./assets/subtype_heroes/transparent/dog_golden_retriever_hero_transparent.png",
+          "vector": {
+            "attach": 1.7,
+            "expression": 1.3,
+            "pace": 0.3,
+            "goal": -0.5,
+            "social": 1.4,
+            "play": 1.1
+          }
+        },
+        {
+          "id": "dog_labrador",
+          "name": "拉布拉多",
+          "keywords": [
+            "开朗",
+            "适应强",
+            "陪玩"
+          ],
+          "summary": "好相处、会配合，既能陪伴也能一起行动。",
+          "image": "./assets/subtype_heroes/transparent/dog_labrador_hero_transparent.png",
+          "vector": {
+            "attach": 1.5,
+            "expression": 1.4,
+            "pace": 1,
+            "goal": 0.2,
+            "social": 1.6,
+            "play": 1.3
+          }
+        },
+        {
+          "id": "dog_border_collie",
+          "name": "边牧",
+          "keywords": [
+            "聪明",
+            "高能",
+            "会规划"
+          ],
+          "summary": "脑子转得快，喜欢一起解决问题、训练默契和升级关系。",
+          "image": "./assets/subtype_heroes/transparent/dog_border_collie_hero_transparent.png",
+          "vector": {
+            "attach": 0.5,
+            "expression": 0.8,
+            "pace": 1.6,
+            "goal": 1.8,
+            "social": 0.7,
+            "play": 1.1
+          }
+        },
+        {
+          "id": "dog_shiba_inu",
+          "name": "柴犬",
+          "keywords": [
+            "独立",
+            "有主见",
+            "傲娇"
+          ],
+          "summary": "可爱但不盲从，关系里需要尊重自主和个人节奏。",
+          "image": "./assets/subtype_heroes/transparent/dog_shiba_inu_hero_transparent.png",
+          "vector": {
+            "attach": -0.8,
+            "expression": -0.5,
+            "pace": 0.7,
+            "goal": 0.5,
+            "social": -0.7,
+            "play": 0.2
+          }
+        },
+        {
+          "id": "dog_samoyed",
+          "name": "萨摩耶",
+          "keywords": [
+            "治愈",
+            "笑脸",
+            "热闹"
+          ],
+          "summary": "明亮、亲近、感染力强，喜欢让关系保持轻松快乐。",
+          "image": "./assets/subtype_heroes/transparent/dog_samoyed_hero_transparent.png",
+          "vector": {
+            "attach": 1.6,
+            "expression": 1.5,
+            "pace": -0.1,
+            "goal": -0.5,
+            "social": 1.7,
+            "play": 1.5
+          }
+        },
+        {
+          "id": "dog_german_shepherd",
+          "name": "德牧",
+          "keywords": [
+            "守护",
+            "责任",
+            "执行力"
+          ],
+          "summary": "认真可靠，适合有责任、有承诺、有共同目标的关系。",
+          "image": "./assets/subtype_heroes/transparent/dog_german_shepherd_hero_transparent.png",
+          "vector": {
+            "attach": 0.7,
+            "expression": 0.4,
+            "pace": 1,
+            "goal": 1.7,
+            "social": 0.2,
+            "play": 0
+          }
+        },
+        {
+          "id": "dog_corgi",
+          "name": "柯基",
+          "keywords": [
+            "机灵",
+            "短腿快乐",
+            "带气氛"
+          ],
+          "summary": "小体型大存在感，擅长把日常变成轻松又有梗的互动。",
+          "image": "./assets/subtype_heroes/transparent/dog_corgi_hero_transparent.png",
+          "vector": {
+            "attach": 0.8,
+            "expression": 1,
+            "pace": 0.4,
+            "goal": 0.1,
+            "social": 1,
+            "play": 1.8
+          }
+        },
+        {
+          "id": "dog_beagle",
+          "name": "比格",
+          "keywords": [
+            "好奇",
+            "爱玩",
+            "气氛组"
+          ],
+          "summary": "探索欲强，关系里需要新鲜感、笑声和一起乱逛的机会。",
+          "image": "./assets/subtype_heroes/transparent/dog_beagle_hero_transparent.png",
+          "vector": {
+            "attach": 1.1,
+            "expression": 1.3,
+            "pace": 1.5,
+            "goal": -0.2,
+            "social": 1.3,
+            "play": 1.6
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "dog_SQ01",
+          "sceneId": "dog_SQ01",
+          "a": "我表达在意时更像稳定守在旁边，少说但一直在。",
+          "b": "我表达在意时会很明显，夸奖、分享、主动靠近都不少。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "dog_SQ02",
+          "sceneId": "dog_SQ02",
+          "a": "我希望关系有各自空间，不需要每天都黏在一起。",
+          "b": "我希望重要的人能高频出现，日常陪伴越稳定越好。",
+          "impacts": [
+            {
+              "weight": 1.1,
+              "axis": "attach",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "dog_SQ03",
+          "sceneId": "dog_SQ03",
+          "a": "我更喜欢散步、做饭、固定路线这类低压陪伴。",
+          "b": "我更喜欢运动、出门、临时计划，一起消耗能量。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "dog_SQ04",
+          "sceneId": "dog_SQ04",
+          "a": "我更在意今天开不开心，不太想把关系任务化。",
+          "b": "我会自然想安排计划、解决问题、让关系更往前走。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "dog_SQ05",
+          "sceneId": "dog_SQ05",
+          "a": "我更适合固定两三个人的小队，不爱复杂社交。",
+          "b": "我很容易融入大家，一群人一起玩会更有精神。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "social",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "dog_SQ06",
+          "sceneId": "dog_SQ06",
+          "a": "我喜欢稳重可靠，不需要一直搞笑热场。",
+          "b": "我喜欢有玩闹感，能接梗、逗笑、把气氛撑起来。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "dog_SQ07",
+          "sceneId": "dog_SQ07",
+          "a": "遇到压力时我会先稳住局面，承担该承担的事。",
+          "b": "遇到压力时我会先照顾情绪，让大家别太紧绷。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": 1,
+              "b": -0.7
+            },
+            {
+              "weight": 0.5,
+              "axis": "attach",
+              "a": 0.2,
+              "b": 0.7
+            }
+          ]
+        },
+        {
+          "id": "dog_SQ08",
+          "sceneId": "dog_SQ08",
+          "a": "我喜欢明确规则和默契，知道彼此该怎么配合。",
+          "b": "我喜欢自由探索，边走边发现更好玩的安排。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": 0.9,
+              "b": -0.2
+            },
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -0.4,
+              "b": 0.9
+            }
+          ]
+        },
+        {
+          "id": "dog_SQ09",
+          "sceneId": "dog_SQ09",
+          "a": "我被靠谱、守约、关键时刻顶得住的人吸引。",
+          "b": "我被开朗、会回应、能把普通日子变快乐的人吸引。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": 0.9,
+              "b": -0.5
+            },
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -0.2,
+              "b": 0.8
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.3,
+              "b": 0.7
+            }
+          ]
+        },
+        {
+          "id": "dog_SQ10",
+          "sceneId": "dog_SQ10",
+          "a": "我的犬系核心更像忠诚、责任、稳定执行。",
+          "b": "我的犬系核心更像热情、陪伴、一起玩到很开心。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": 0.9,
+              "b": -0.5
+            },
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": 0.2,
+              "b": 0.7
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.4,
+              "b": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "familyId": "rabbit",
+      "familyName": "兔系",
+      "tier": "A",
+      "image": "./assets/animals/transparent/rabbit/rabbit_hero_transparent.png",
+      "axes": {
+        "attach": "安心贴近/谨慎留白",
+        "expression": "直白/含蓄",
+        "pace": "窝着/蹦出去",
+        "goal": "感受/推进",
+        "social": "小圈/多人",
+        "play": "温软/灵动"
+      },
+      "subtypes": [
+        {
+          "id": "rabbit_holland_lop",
+          "name": "荷兰垂耳",
+          "keywords": [
+            "温柔",
+            "依赖感",
+            "软软"
+          ],
+          "summary": "很吃安全感，适合细水长流、温柔靠近的关系。",
+          "image": "./assets/subtype_heroes/transparent/rabbit_holland_lop_hero_transparent.png",
+          "vector": {
+            "attach": 1.5,
+            "expression": 0.2,
+            "pace": -1.4,
+            "goal": -1,
+            "social": -1,
+            "play": 0.3
+          }
+        },
+        {
+          "id": "rabbit_dwarf_rabbit",
+          "name": "侏儒兔",
+          "keywords": [
+            "小机灵",
+            "谨慎",
+            "跳跃感"
+          ],
+          "summary": "敏感但灵活，喜欢在可控范围里探索新鲜感。",
+          "image": "./assets/subtype_heroes/transparent/rabbit_dwarf_rabbit_hero_transparent.png",
+          "vector": {
+            "attach": -0.5,
+            "expression": -0.6,
+            "pace": 0.8,
+            "goal": 0.4,
+            "social": -1.2,
+            "play": 1.1
+          }
+        },
+        {
+          "id": "rabbit_lionhead",
+          "name": "狮子兔",
+          "keywords": [
+            "可爱气场",
+            "有存在感",
+            "蓬松"
+          ],
+          "summary": "外柔内有小气场，需要被看见，也需要舒服的互动感。",
+          "image": "./assets/subtype_heroes/transparent/rabbit_lionhead_hero_transparent.png",
+          "vector": {
+            "attach": 0.4,
+            "expression": 0.8,
+            "pace": 0.2,
+            "goal": 0.1,
+            "social": 0.4,
+            "play": 1.5
+          }
+        },
+        {
+          "id": "rabbit_angora",
+          "name": "安哥拉",
+          "keywords": [
+            "蓬蓬",
+            "慢节奏",
+            "被照顾"
+          ],
+          "summary": "偏慢热和柔软，关系里喜欢被耐心照顾、慢慢熟。",
+          "image": "./assets/subtype_heroes/transparent/rabbit_angora_hero_transparent.png",
+          "vector": {
+            "attach": 0.8,
+            "expression": -0.2,
+            "pace": -1.1,
+            "goal": -0.7,
+            "social": -0.4,
+            "play": -0.2
+          }
+        },
+        {
+          "id": "rabbit_rex",
+          "name": "雷克斯",
+          "keywords": [
+            "干净利落",
+            "触感派",
+            "克制"
+          ],
+          "summary": "舒适但不黏腻，偏好稳定、清爽、有分寸的相处。",
+          "image": "./assets/subtype_heroes/transparent/rabbit_rex_hero_transparent.png",
+          "vector": {
+            "attach": 0.1,
+            "expression": 0.1,
+            "pace": -0.5,
+            "goal": 0.8,
+            "social": -0.3,
+            "play": -0.7
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "rabbit_SQ01",
+          "sceneId": "rabbit_SQ01",
+          "a": "我需要对方动作轻一点、节奏慢一点，才会放心靠近。",
+          "b": "如果对方温柔又主动，我会很快愿意待在对方身边。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -0.5,
+              "b": 1
+            },
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -0.4,
+              "b": 0.2
+            }
+          ]
+        },
+        {
+          "id": "rabbit_SQ02",
+          "sceneId": "rabbit_SQ02",
+          "a": "我不太会立刻说需求，更习惯用反应和小动作表达。",
+          "b": "我会把想要被陪、想要被哄讲得比较清楚。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "rabbit_SQ03",
+          "sceneId": "rabbit_SQ03",
+          "a": "我喜欢窝在安全角落，熟悉的地方最能放松。",
+          "b": "我喜欢短短出门蹦一圈，有一点新鲜感会开心。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "rabbit_SQ04",
+          "sceneId": "rabbit_SQ04",
+          "a": "我希望关系先柔软舒服，不要太多要求。",
+          "b": "我希望关系有一点秩序和安排，这样更安心。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": -0.8,
+              "b": 0.8
+            }
+          ]
+        },
+        {
+          "id": "rabbit_SQ05",
+          "sceneId": "rabbit_SQ05",
+          "a": "我更适合小范围亲近，不喜欢被很多人同时注意。",
+          "b": "我也可以在温和的多人局里慢慢活跃起来。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "social",
+              "a": -1,
+              "b": 0.8
+            }
+          ]
+        },
+        {
+          "id": "rabbit_SQ06",
+          "sceneId": "rabbit_SQ06",
+          "a": "我更喜欢安静陪伴，不需要太多闹腾。",
+          "b": "我喜欢可爱的小互动、小玩笑、小仪式感。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.8,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "rabbit_SQ07",
+          "sceneId": "rabbit_SQ07",
+          "a": "关系不稳定时，我会先缩回自己的安全区。",
+          "b": "关系不稳定时，我会希望对方明确哄我、靠近我。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -0.6,
+              "b": 1
+            },
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -0.3,
+              "b": 0.6
+            }
+          ]
+        },
+        {
+          "id": "rabbit_SQ08",
+          "sceneId": "rabbit_SQ08",
+          "a": "我会被耐心、干净、不会压迫我的人吸引。",
+          "b": "我会被有趣、会逗我、能带我轻松尝试的人吸引。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -0.6,
+              "b": 0.8
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.3,
+              "b": 0.9
+            }
+          ]
+        },
+        {
+          "id": "rabbit_SQ09",
+          "sceneId": "rabbit_SQ09",
+          "a": "我的可爱更偏软软被照顾。",
+          "b": "我的可爱更偏机灵有主意。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": 0.6,
+              "b": -0.4
+            },
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": -0.5,
+              "b": 0.7
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": 0.1,
+              "b": 0.8
+            }
+          ]
+        },
+        {
+          "id": "rabbit_SQ10",
+          "sceneId": "rabbit_SQ10",
+          "a": "我的兔系核心更像慢热、安全、温柔地待在一起。",
+          "b": "我的兔系核心更像轻巧、敏感、时不时蹦出新想法。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -0.9,
+              "b": 0.8
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.2,
+              "b": 0.8
+            },
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -0.4,
+              "b": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "familyId": "horse",
+      "familyName": "马系",
+      "tier": "A",
+      "image": "./assets/animals/transparent/horse/horse_hero_transparent.png",
+      "axes": {
+        "attach": "并肩/独行",
+        "expression": "直白/含蓄",
+        "pace": "慢走/奔跑",
+        "goal": "感受/方向",
+        "social": "小圈/多人",
+        "play": "认真/玩乐"
+      },
+      "subtypes": [
+        {
+          "id": "horse_arabian",
+          "name": "阿拉伯马",
+          "keywords": [
+            "灵气",
+            "热情",
+            "远行"
+          ],
+          "summary": "敏锐、漂亮、有行动力，喜欢有风景也有情绪连接的关系。",
+          "image": "./assets/subtype_heroes/transparent/horse_arabian_hero_transparent.png",
+          "vector": {
+            "attach": 0.5,
+            "expression": 1.1,
+            "pace": 1.5,
+            "goal": 1.2,
+            "social": 0.6,
+            "play": 1
+          }
+        },
+        {
+          "id": "horse_quarter_horse",
+          "name": "夸特马",
+          "keywords": [
+            "稳定",
+            "实干",
+            "可靠"
+          ],
+          "summary": "反应快但不浮躁，适合一起做事、把日子推进的人。",
+          "image": "./assets/subtype_heroes/transparent/horse_quarter_horse_hero_transparent.png",
+          "vector": {
+            "attach": 0.8,
+            "expression": 0.5,
+            "pace": 0.8,
+            "goal": 1.4,
+            "social": 0.8,
+            "play": 0.5
+          }
+        },
+        {
+          "id": "horse_thoroughbred",
+          "name": "纯血马",
+          "keywords": [
+            "冲刺",
+            "胜负欲",
+            "速度"
+          ],
+          "summary": "目标感和速度感强，被挑战、成长和高能路线吸引。",
+          "image": "./assets/subtype_heroes/transparent/horse_thoroughbred_hero_transparent.png",
+          "vector": {
+            "attach": -0.2,
+            "expression": 0.3,
+            "pace": 1.8,
+            "goal": 1.7,
+            "social": -0.2,
+            "play": 0.4
+          }
+        },
+        {
+          "id": "horse_friesian",
+          "name": "弗里斯兰",
+          "keywords": [
+            "沉稳",
+            "气场",
+            "仪式感"
+          ],
+          "summary": "稳重、有气质、重承诺，适合深而慢的长期同行。",
+          "image": "./assets/subtype_heroes/transparent/horse_friesian_hero_transparent.png",
+          "vector": {
+            "attach": 0.3,
+            "expression": -0.4,
+            "pace": -0.5,
+            "goal": 1.2,
+            "social": -0.6,
+            "play": -0.4
+          }
+        },
+        {
+          "id": "horse_shetland_pony",
+          "name": "设特兰小马",
+          "keywords": [
+            "亲切",
+            "小太阳",
+            "陪玩"
+          ],
+          "summary": "亲近、可爱、好玩，擅长把同行变成轻松愉快的小冒险。",
+          "image": "./assets/subtype_heroes/transparent/horse_shetland_pony_hero_transparent.png",
+          "vector": {
+            "attach": 1.2,
+            "expression": 0.8,
+            "pace": 0.2,
+            "goal": -0.4,
+            "social": 1.1,
+            "play": 1.4
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "horse_SQ01",
+          "sceneId": "horse_SQ01",
+          "a": "我更喜欢各自有缰绳，靠并肩默契维持关系。",
+          "b": "我喜欢关系里有明确陪伴感，可以一起往前跑。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -0.6,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "horse_SQ02",
+          "sceneId": "horse_SQ02",
+          "a": "我表达支持更偏实际行动，不一定说很多漂亮话。",
+          "b": "我会直接鼓励、夸奖、把情绪能量给出来。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -0.8,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "horse_SQ03",
+          "sceneId": "horse_SQ03",
+          "a": "我喜欢慢慢散步式的相处，路线稳定也很好。",
+          "b": "我喜欢开阔、有速度、有目的地的相处。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "horse_SQ04",
+          "sceneId": "horse_SQ04",
+          "a": "我更希望一起感受风景，不必总想着结果。",
+          "b": "我会自然想定方向、定计划、跑出一点成绩。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "horse_SQ05",
+          "sceneId": "horse_SQ05",
+          "a": "我更适合固定搭子或小队，一起配合就够了。",
+          "b": "我喜欢进入更大的队伍，被共同气氛带起来。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "social",
+              "a": -0.8,
+              "b": 0.9
+            }
+          ]
+        },
+        {
+          "id": "horse_SQ06",
+          "sceneId": "horse_SQ06",
+          "a": "我偏稳重，不太需要一路玩闹。",
+          "b": "我喜欢同行路上有笑点、有即兴、有小比赛。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.8,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "horse_SQ07",
+          "sceneId": "horse_SQ07",
+          "a": "面对新路线，我会先看是否靠谱再出发。",
+          "b": "面对新路线，我会因为未知感而兴奋。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -0.7,
+              "b": 1
+            },
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": 0.3,
+              "b": 0.7
+            }
+          ]
+        },
+        {
+          "id": "horse_SQ08",
+          "sceneId": "horse_SQ08",
+          "a": "我更欣赏沉稳、有承诺、有仪式感的人。",
+          "b": "我更欣赏灵动、有冲劲、能带我看更远的人。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -0.6,
+              "b": 0.9
+            },
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -0.3,
+              "b": 0.6
+            }
+          ]
+        },
+        {
+          "id": "horse_SQ09",
+          "sceneId": "horse_SQ09",
+          "a": "关系里我想成为可靠的同行者。",
+          "b": "关系里我想成为点燃路线的人。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": 0.8,
+              "b": 0.5
+            },
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -0.2,
+              "b": 0.8
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.2,
+              "b": 0.7
+            }
+          ]
+        },
+        {
+          "id": "horse_SQ10",
+          "sceneId": "horse_SQ10",
+          "a": "我的马系核心更像长线、沉稳、一起走远。",
+          "b": "我的马系核心更像速度、开阔、把生活跑起来。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -0.8,
+              "b": 1
+            },
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": 0.4,
+              "b": 0.9
+            },
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -0.3,
+              "b": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "familyId": "sheep",
+      "familyName": "羊系",
+      "tier": "A",
+      "image": "./assets/animals/transparent/sheep/sheep_hero_transparent.png",
+      "axes": {
+        "attach": "被接住/留空间",
+        "expression": "直白/含蓄",
+        "pace": "慢热/活络",
+        "goal": "感受/推进",
+        "social": "小窝/群体",
+        "play": "认真/玩乐"
+      },
+      "subtypes": [
+        {
+          "id": "sheep_merino",
+          "name": "美利奴",
+          "keywords": [
+            "柔软",
+            "稳定",
+            "细腻"
+          ],
+          "summary": "柔软细腻、慢慢升温，适合低压稳定的关系。",
+          "image": "./assets/subtype_heroes/transparent/sheep_merino_hero_transparent.png",
+          "vector": {
+            "attach": 0.7,
+            "expression": -0.2,
+            "pace": -1.2,
+            "goal": -0.8,
+            "social": 0.3,
+            "play": -0.4
+          }
+        },
+        {
+          "id": "sheep_valais_blacknose",
+          "name": "瓦莱黑鼻羊",
+          "keywords": [
+            "甜感",
+            "可爱",
+            "合群"
+          ],
+          "summary": "亲和、可爱、愿意靠近，适合被大家喜欢的温暖关系。",
+          "image": "./assets/subtype_heroes/transparent/sheep_valais_blacknose_hero_transparent.png",
+          "vector": {
+            "attach": 1.4,
+            "expression": 0.6,
+            "pace": -0.7,
+            "goal": -0.9,
+            "social": 1,
+            "play": 1.1
+          }
+        },
+        {
+          "id": "sheep_suffolk",
+          "name": "萨福克",
+          "keywords": [
+            "实在",
+            "可靠",
+            "会照顾"
+          ],
+          "summary": "温和但有执行力，关系里能踏实照顾现实生活。",
+          "image": "./assets/subtype_heroes/transparent/sheep_suffolk_hero_transparent.png",
+          "vector": {
+            "attach": 0.3,
+            "expression": 0.1,
+            "pace": 0.2,
+            "goal": 1,
+            "social": 0.7,
+            "play": 0.2
+          }
+        },
+        {
+          "id": "sheep_jacob",
+          "name": "雅各布羊",
+          "keywords": [
+            "特别",
+            "有棱角",
+            "独立"
+          ],
+          "summary": "柔软里带一点特别和主见，不想被简单归类。",
+          "image": "./assets/subtype_heroes/transparent/sheep_jacob_hero_transparent.png",
+          "vector": {
+            "attach": -0.5,
+            "expression": -0.4,
+            "pace": 0.4,
+            "goal": 0.9,
+            "social": -0.6,
+            "play": 0.1
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "sheep_SQ01",
+          "sceneId": "sheep_SQ01",
+          "a": "我喜欢关系慢慢熟，太快靠近会有压力。",
+          "b": "我喜欢被温柔接住，熟了以后会自然贴近。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -0.3,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "sheep_SQ02",
+          "sceneId": "sheep_SQ02",
+          "a": "我表达在意比较含蓄，会用照顾和陪伴代替直说。",
+          "b": "我会明确表达喜欢，也愿意给对方很多正反馈。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "sheep_SQ03",
+          "sceneId": "sheep_SQ03",
+          "a": "我更喜欢重复、稳定、可预期的相处。",
+          "b": "我可以接受一点变化，只要氛围是柔和的。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -1,
+              "b": 0.7
+            }
+          ]
+        },
+        {
+          "id": "sheep_SQ04",
+          "sceneId": "sheep_SQ04",
+          "a": "我希望关系像软垫一样，先让人放松。",
+          "b": "我也会在意现实安排，关系要能照顾生活。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": -0.9,
+              "b": 0.9
+            }
+          ]
+        },
+        {
+          "id": "sheep_SQ05",
+          "sceneId": "sheep_SQ05",
+          "a": "我更适合一个小窝，熟人之间互相照应。",
+          "b": "我在温暖的群体里会更有归属感。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "social",
+              "a": -0.6,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "sheep_SQ06",
+          "sceneId": "sheep_SQ06",
+          "a": "我偏安静治愈，不一定负责热场。",
+          "b": "我其实有可爱和俏皮的一面，熟了会冒出来。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.7,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "sheep_SQ07",
+          "sceneId": "sheep_SQ07",
+          "a": "如果对方强势推进，我会变得更谨慎。",
+          "b": "如果对方稳定照顾，我会慢慢交出信任。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -0.5,
+              "b": 1
+            },
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -0.4,
+              "b": -0.2
+            }
+          ]
+        },
+        {
+          "id": "sheep_SQ08",
+          "sceneId": "sheep_SQ08",
+          "a": "我更像一团舒服的毛线，重在陪伴感。",
+          "b": "我更像有角的小羊，温和但有自己的判断。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": -0.7,
+              "b": 0.9
+            },
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": 0.6,
+              "b": -0.4
+            }
+          ]
+        },
+        {
+          "id": "sheep_SQ09",
+          "sceneId": "sheep_SQ09",
+          "a": "我会被稳定、柔和、不催促的人吸引。",
+          "b": "我会被实在、可靠、能一起把生活安排好的人吸引。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -0.8,
+              "b": 0.2
+            },
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": -0.4,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "sheep_SQ10",
+          "sceneId": "sheep_SQ10",
+          "a": "我的羊系核心更像柔软、合群、被温柔围住。",
+          "b": "我的羊系核心更像温和但有主见，稳稳处理现实。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "social",
+              "a": 0.9,
+              "b": -0.2
+            },
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": -0.6,
+              "b": 1
+            },
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": 0.2,
+              "b": -0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "familyId": "cow",
+      "familyName": "牛系",
+      "tier": "A",
+      "image": "./assets/animals/transparent/cow/cow_hero_transparent.png",
+      "axes": {
+        "attach": "踏实陪伴/清楚边界",
+        "expression": "直白/含蓄",
+        "pace": "安稳/探索",
+        "goal": "舒服/承担",
+        "social": "小圈/多人",
+        "play": "朴素/轻松"
+      },
+      "subtypes": [
+        {
+          "id": "cow_highland",
+          "name": "海兰牛",
+          "keywords": [
+            "毛茸茸",
+            "慢稳",
+            "安全感"
+          ],
+          "summary": "慢热但厚实，给人很稳的安全底座。",
+          "image": "./assets/subtype_heroes/transparent/cow_highland_hero_transparent.png",
+          "vector": {
+            "attach": 0.8,
+            "expression": -0.3,
+            "pace": -1.2,
+            "goal": -0.6,
+            "social": -0.3,
+            "play": -0.1
+          }
+        },
+        {
+          "id": "cow_jersey",
+          "name": "泽西牛",
+          "keywords": [
+            "亲和",
+            "甜暖",
+            "日常感"
+          ],
+          "summary": "亲切温暖，很适合把关系过成舒服的生活日常。",
+          "image": "./assets/subtype_heroes/transparent/cow_jersey_hero_transparent.png",
+          "vector": {
+            "attach": 1.2,
+            "expression": 0.7,
+            "pace": -0.6,
+            "goal": -0.5,
+            "social": 0.8,
+            "play": 0.6
+          }
+        },
+        {
+          "id": "cow_holstein",
+          "name": "荷斯坦",
+          "keywords": [
+            "规律",
+            "产出",
+            "好搭档"
+          ],
+          "summary": "有秩序、能配合，喜欢稳定推进和清晰分工。",
+          "image": "./assets/subtype_heroes/transparent/cow_holstein_hero_transparent.png",
+          "vector": {
+            "attach": 0.2,
+            "expression": 0.2,
+            "pace": -0.2,
+            "goal": 1,
+            "social": 0.5,
+            "play": -0.2
+          }
+        },
+        {
+          "id": "cow_angus",
+          "name": "安格斯",
+          "keywords": [
+            "实干",
+            "低调",
+            "抗压"
+          ],
+          "summary": "低调可靠、抗压能力强，关键时刻能顶住。",
+          "image": "./assets/subtype_heroes/transparent/cow_angus_hero_transparent.png",
+          "vector": {
+            "attach": -0.4,
+            "expression": -0.6,
+            "pace": 0.3,
+            "goal": 1.5,
+            "social": -0.5,
+            "play": -0.6
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "cow_SQ01",
+          "sceneId": "cow_SQ01",
+          "a": "我喜欢慢慢建立信任，稳定出现比热烈承诺重要。",
+          "b": "我会用明确陪伴和照顾，让对方知道我在。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -0.3,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "cow_SQ02",
+          "sceneId": "cow_SQ02",
+          "a": "我不太擅长花哨表达，更像默默把事做好。",
+          "b": "我会把关心说出来，也会制造一点甜甜的日常。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "cow_SQ03",
+          "sceneId": "cow_SQ03",
+          "a": "我喜欢固定节奏，生活规律会让我更安心。",
+          "b": "我可以接受计划外变化，只要别太乱。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -1,
+              "b": 0.7
+            }
+          ]
+        },
+        {
+          "id": "cow_SQ04",
+          "sceneId": "cow_SQ04",
+          "a": "我更看重舒服安稳，不想关系里全是任务。",
+          "b": "我会自然承担责任，关系里要有人把现实托住。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": -1,
+              "b": 1.1
+            }
+          ]
+        },
+        {
+          "id": "cow_SQ05",
+          "sceneId": "cow_SQ05",
+          "a": "我更适合简单熟悉的人际，不爱复杂热闹。",
+          "b": "我愿意在可靠群体里合作，大家各司其职。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "social",
+              "a": -0.8,
+              "b": 0.8
+            }
+          ]
+        },
+        {
+          "id": "cow_SQ06",
+          "sceneId": "cow_SQ06",
+          "a": "我比较朴素直接，不一定会刻意逗趣。",
+          "b": "我喜欢生活里有轻松的小甜点和小玩笑。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.8,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "cow_SQ07",
+          "sceneId": "cow_SQ07",
+          "a": "面对冲突，我会先降速，让局面稳下来。",
+          "b": "面对冲突，我会直接处理问题，不拖泥带水。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -0.7,
+              "b": 0.5
+            },
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": -0.2,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "cow_SQ08",
+          "sceneId": "cow_SQ08",
+          "a": "我会被毛茸茸、温厚、不催人的陪伴打动。",
+          "b": "我会被低调能干、关键时刻靠谱的人打动。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": 0.7,
+              "b": -0.2
+            },
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": -0.5,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "cow_SQ09",
+          "sceneId": "cow_SQ09",
+          "a": "我的可靠更像给对方一个慢慢休息的地方。",
+          "b": "我的可靠更像把计划、资源和责任安排明白。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": -0.7,
+              "b": 1
+            },
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -0.2,
+              "b": 0.4
+            }
+          ]
+        },
+        {
+          "id": "cow_SQ10",
+          "sceneId": "cow_SQ10",
+          "a": "我的牛系核心更像厚实、温暖、生活感。",
+          "b": "我的牛系核心更像实干、抗压、把事情落地。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": -0.8,
+              "b": 1.1
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": 0.2,
+              "b": -0.5
+            },
+            {
+              "weight": 1,
+              "axis": "social",
+              "a": 0.2,
+              "b": -0.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "familyId": "bear",
+      "familyName": "熊系",
+      "tier": "A",
+      "image": "./assets/animals/transparent/bear/bear_hero_transparent.png",
+      "axes": {
+        "attach": "抱抱/独处",
+        "expression": "直白/含蓄",
+        "pace": "冬眠/探索",
+        "goal": "舒服/守护",
+        "social": "小圈/多人",
+        "play": "认真/玩乐"
+      },
+      "subtypes": [
+        {
+          "id": "bear_brown_bear",
+          "name": "棕熊",
+          "keywords": [
+            "厚实",
+            "保护",
+            "生活力"
+          ],
+          "summary": "温暖、有生活力，能给关系很扎实的承托。",
+          "image": "./assets/subtype_heroes/transparent/bear_brown_bear_hero_transparent.png",
+          "vector": {
+            "attach": 1,
+            "expression": 0.4,
+            "pace": -0.4,
+            "goal": 0.3,
+            "social": -0.2,
+            "play": 0.4
+          }
+        },
+        {
+          "id": "bear_panda",
+          "name": "熊猫",
+          "keywords": [
+            "慢悠悠",
+            "可爱",
+            "被喜欢"
+          ],
+          "summary": "松弛可爱，适合低压、治愈、有日常感的关系。",
+          "image": "./assets/subtype_heroes/transparent/bear_panda_hero_transparent.png",
+          "vector": {
+            "attach": 1.2,
+            "expression": 0.2,
+            "pace": -1.4,
+            "goal": -1,
+            "social": 1,
+            "play": 0.7
+          }
+        },
+        {
+          "id": "bear_polar_bear",
+          "name": "北极熊",
+          "keywords": [
+            "独立",
+            "冷静",
+            "强大"
+          ],
+          "summary": "独立、冷静、抗压，喜欢尊重边界的强者陪伴。",
+          "image": "./assets/subtype_heroes/transparent/bear_polar_bear_hero_transparent.png",
+          "vector": {
+            "attach": -0.5,
+            "expression": -0.8,
+            "pace": 0.3,
+            "goal": 1.3,
+            "social": -1,
+            "play": -0.5
+          }
+        },
+        {
+          "id": "bear_sun_bear",
+          "name": "马来熊",
+          "keywords": [
+            "机灵",
+            "好奇",
+            "活泼"
+          ],
+          "summary": "灵活好奇、很会找乐子，关系里需要新鲜和轻快互动。",
+          "image": "./assets/subtype_heroes/transparent/bear_sun_bear_hero_transparent.png",
+          "vector": {
+            "attach": 0.4,
+            "expression": 1.1,
+            "pace": 1.4,
+            "goal": 0.2,
+            "social": 0.5,
+            "play": 1.5
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "bear_SQ01",
+          "sceneId": "bear_SQ01",
+          "a": "我需要自己的洞穴感，独处充电很重要。",
+          "b": "我喜欢抱抱感和陪伴感，重要的人要靠得住。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -0.7,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "bear_SQ02",
+          "sceneId": "bear_SQ02",
+          "a": "我表达关心比较沉稳，不会一直挂在嘴边。",
+          "b": "我会比较明显地表达关心、安慰和保护欲。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -0.8,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "bear_SQ03",
+          "sceneId": "bear_SQ03",
+          "a": "我喜欢慢节奏，像冬眠一样把自己养回来。",
+          "b": "我喜欢出去找新鲜东西，保持一点野外探索感。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "bear_SQ04",
+          "sceneId": "bear_SQ04",
+          "a": "我更想把关系过得舒服，不想太强调责任。",
+          "b": "我会自然进入守护角色，关键时刻要能撑住。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": -0.9,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "bear_SQ05",
+          "sceneId": "bear_SQ05",
+          "a": "我更偏安静熟人圈，不太需要被大家围观。",
+          "b": "我可以成为团体里很受欢迎的治愈存在。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "social",
+              "a": -1,
+              "b": 0.9
+            }
+          ]
+        },
+        {
+          "id": "bear_SQ06",
+          "sceneId": "bear_SQ06",
+          "a": "我更像厚实稳定的陪伴，不一定爱闹。",
+          "b": "我有活泼贪玩的一面，会主动制造快乐。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.7,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "bear_SQ07",
+          "sceneId": "bear_SQ07",
+          "a": "我被冷静强大、有边界的人吸引。",
+          "b": "我被温暖厚实、愿意抱住情绪的人吸引。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -0.6,
+              "b": 1
+            },
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -0.4,
+              "b": 0.6
+            }
+          ]
+        },
+        {
+          "id": "bear_SQ08",
+          "sceneId": "bear_SQ08",
+          "a": "我处理问题时会先保护自己和核心圈。",
+          "b": "我处理问题时会先让所有人放松下来。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "social",
+              "a": -0.5,
+              "b": 0.8
+            },
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": 0.7,
+              "b": -0.5
+            }
+          ]
+        },
+        {
+          "id": "bear_SQ09",
+          "sceneId": "bear_SQ09",
+          "a": "我的安全感来自实力、边界和可控感。",
+          "b": "我的安全感来自亲近、松弛和被喜欢。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -0.7,
+              "b": 0.9
+            },
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": 0.8,
+              "b": -0.7
+            }
+          ]
+        },
+        {
+          "id": "bear_SQ10",
+          "sceneId": "bear_SQ10",
+          "a": "我的熊系核心更像强大、稳、能守住边界。",
+          "b": "我的熊系核心更像温暖、可爱、把人治愈。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": 1,
+              "b": -0.7
+            },
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -0.4,
+              "b": 0.9
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.4,
+              "b": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "familyId": "penguin",
+      "familyName": "企鹅系",
+      "tier": "A",
+      "image": "./assets/animals/transparent/penguin/penguin_hero_transparent.png",
+      "axes": {
+        "attach": "固定伴侣/群体",
+        "expression": "直白/含蓄",
+        "pace": "守节奏/小冒险",
+        "goal": "仪式/日常",
+        "social": "小圈/多人",
+        "play": "认真/玩乐"
+      },
+      "subtypes": [
+        {
+          "id": "penguin_emperor",
+          "name": "帝企鹅",
+          "keywords": [
+            "仪式感",
+            "长期",
+            "责任"
+          ],
+          "summary": "重承诺、重长期，适合稳定且有仪式感的陪伴。",
+          "image": "./assets/subtype_heroes/transparent/penguin_emperor_hero_transparent.png",
+          "vector": {
+            "attach": 0.8,
+            "expression": -0.2,
+            "pace": -1.2,
+            "goal": 1.4,
+            "social": 0.2,
+            "play": -0.3
+          }
+        },
+        {
+          "id": "penguin_little_blue",
+          "name": "小蓝企鹅",
+          "keywords": [
+            "小只",
+            "亲切",
+            "轻快"
+          ],
+          "summary": "轻快可爱、适应力强，喜欢结伴但不沉重。",
+          "image": "./assets/subtype_heroes/transparent/penguin_little_blue_hero_transparent.png",
+          "vector": {
+            "attach": 0.6,
+            "expression": 0.8,
+            "pace": 0.5,
+            "goal": -0.6,
+            "social": 1.3,
+            "play": 1.4
+          }
+        },
+        {
+          "id": "penguin_rockhopper",
+          "name": "跳岩企鹅",
+          "keywords": [
+            "叛逆",
+            "活力",
+            "好玩"
+          ],
+          "summary": "个性明显、活力强，喜欢有点不按常理的互动。",
+          "image": "./assets/subtype_heroes/transparent/penguin_rockhopper_hero_transparent.png",
+          "vector": {
+            "attach": 0.1,
+            "expression": 1.2,
+            "pace": 1.5,
+            "goal": 0.5,
+            "social": 0.6,
+            "play": 1.8
+          }
+        },
+        {
+          "id": "penguin_adelie",
+          "name": "阿德利企鹅",
+          "keywords": [
+            "利落",
+            "小队",
+            "行动"
+          ],
+          "summary": "行动利落、很适合小队协作，有热闹但不散漫。",
+          "image": "./assets/subtype_heroes/transparent/penguin_adelie_hero_transparent.png",
+          "vector": {
+            "attach": 0.4,
+            "expression": 0.4,
+            "pace": 0.3,
+            "goal": 0.8,
+            "social": 0.8,
+            "play": 0.5
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "penguin_SQ01",
+          "sceneId": "penguin_SQ01",
+          "a": "我喜欢固定搭子，关系稳定比新鲜人数重要。",
+          "b": "我喜欢小队氛围，大家一起热热闹闹也很舒服。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "social",
+              "a": -0.6,
+              "b": 1
+            },
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": 0.7,
+              "b": 0.2
+            }
+          ]
+        },
+        {
+          "id": "penguin_SQ02",
+          "sceneId": "penguin_SQ02",
+          "a": "我表达喜欢比较克制，但会长期稳定出现。",
+          "b": "我会直接互动、招呼、把气氛带起来。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "penguin_SQ03",
+          "sceneId": "penguin_SQ03",
+          "a": "我喜欢按固定节奏走，不太爱临时变动。",
+          "b": "我喜欢偶尔跳出路线，做点新鲜的小冒险。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "penguin_SQ04",
+          "sceneId": "penguin_SQ04",
+          "a": "我很看重关系里的承诺、纪念日和长期约定。",
+          "b": "我更看重日常开心，不想被仪式和规则绑太紧。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": 1,
+              "b": -0.7
+            }
+          ]
+        },
+        {
+          "id": "penguin_SQ05",
+          "sceneId": "penguin_SQ05",
+          "a": "我更像安静排队的企鹅，讲秩序和默契。",
+          "b": "我更像会突然跳起来的企鹅，个性和玩心更明显。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.8,
+              "b": 1
+            },
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -0.5,
+              "b": 0.8
+            }
+          ]
+        },
+        {
+          "id": "penguin_SQ06",
+          "sceneId": "penguin_SQ06",
+          "a": "我在关系里会慢慢靠近，不急着变热烈。",
+          "b": "我喜欢有明确回应，越互动越有安全感。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -0.3,
+              "b": 0.9
+            },
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -0.4,
+              "b": 0.7
+            }
+          ]
+        },
+        {
+          "id": "penguin_SQ07",
+          "sceneId": "penguin_SQ07",
+          "a": "面对问题，我会先守住节奏和责任。",
+          "b": "面对问题，我会先把大家带回轻松状态。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": 1,
+              "b": -0.6
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.3,
+              "b": 0.7
+            }
+          ]
+        },
+        {
+          "id": "penguin_SQ08",
+          "sceneId": "penguin_SQ08",
+          "a": "我被稳重、长期主义、有仪式感的人吸引。",
+          "b": "我被可爱、机灵、能一起玩的人吸引。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": 1,
+              "b": -0.5
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.4,
+              "b": 0.9
+            }
+          ]
+        },
+        {
+          "id": "penguin_SQ09",
+          "sceneId": "penguin_SQ09",
+          "a": "我更愿意成为可靠伴侣，而不是热闹中心。",
+          "b": "我更愿意成为小队里的活力按钮。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "social",
+              "a": -0.4,
+              "b": 0.9
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.5,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "penguin_SQ10",
+          "sceneId": "penguin_SQ10",
+          "a": "我的企鹅核心更像长期、承诺、并肩过冬。",
+          "b": "我的企鹅核心更像结伴、轻快、一起跳进生活。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": 1,
+              "b": -0.4
+            },
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -0.8,
+              "b": 0.8
+            },
+            {
+              "weight": 1,
+              "axis": "social",
+              "a": -0.2,
+              "b": 0.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "familyId": "bird",
+      "familyName": "鸟鸟系",
+      "tier": "A",
+      "image": "./assets/animals/transparent/bird/bird_hero_transparent.png",
+      "axes": {
+        "attach": "自在/黏人",
+        "expression": "安静/会叫",
+        "pace": "慢游/扑腾",
+        "goal": "感受/秩序",
+        "social": "独处/成群",
+        "play": "优雅/可爱"
+      },
+      "subtypes": [
+        {
+          "id": "bird_parrot",
+          "name": "鹦鹉",
+          "keywords": [
+            "会说",
+            "亮眼",
+            "高互动"
+          ],
+          "summary": "表达欲强、反应快，喜欢有声音、有颜色、有来有回的关系。",
+          "image": "./assets/subtype_heroes/transparent/bird_parrot_hero_transparent.png",
+          "vector": {
+            "attach": 0.8,
+            "expression": 1.7,
+            "pace": 1.1,
+            "goal": -0.2,
+            "social": 1.2,
+            "play": 1.3
+          }
+        },
+        {
+          "id": "bird_chick",
+          "name": "小鸡",
+          "keywords": [
+            "软萌",
+            "日常",
+            "被照顾"
+          ],
+          "summary": "亲切、暖乎、生活感强，适合轻松陪伴和稳定的小开心。",
+          "image": "./assets/subtype_heroes/transparent/bird_chick_hero_transparent.png",
+          "vector": {
+            "attach": 1.3,
+            "expression": 0.7,
+            "pace": -0.2,
+            "goal": -0.7,
+            "social": 0.8,
+            "play": 1.7
+          }
+        },
+        {
+          "id": "bird_white_duck",
+          "name": "小白鸭",
+          "keywords": [
+            "松弛",
+            "结伴",
+            "水感"
+          ],
+          "summary": "松弛自然、爱结伴，关系里需要舒服节奏和一点呆萌快乐。",
+          "image": "./assets/subtype_heroes/transparent/bird_white_duck_hero_transparent.png",
+          "vector": {
+            "attach": 0.6,
+            "expression": 0.2,
+            "pace": -0.8,
+            "goal": -0.4,
+            "social": 1,
+            "play": 0.9
+          }
+        },
+        {
+          "id": "bird_white_swan",
+          "name": "白天鹅",
+          "keywords": [
+            "优雅",
+            "稳定",
+            "仪式感"
+          ],
+          "summary": "温柔但有姿态，重视关系里的体面、稳定和漂亮秩序。",
+          "image": "./assets/subtype_heroes/transparent/bird_white_swan_hero_transparent.png",
+          "vector": {
+            "attach": -0.2,
+            "expression": -0.7,
+            "pace": -1,
+            "goal": 1.1,
+            "social": -0.1,
+            "play": -0.6
+          }
+        },
+        {
+          "id": "bird_black_swan",
+          "name": "黑天鹅",
+          "keywords": [
+            "独特",
+            "克制",
+            "高辨识"
+          ],
+          "summary": "气质独特、边界清楚，喜欢有审美、有深度、不过度吵闹的连接。",
+          "image": "./assets/subtype_heroes/transparent/bird_black_swan_hero_transparent.png",
+          "vector": {
+            "attach": -0.7,
+            "expression": -0.4,
+            "pace": -0.5,
+            "goal": 1.4,
+            "social": -0.7,
+            "play": -0.2
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "bird_SQ01",
+          "sceneId": "bird_SQ01",
+          "a": "我喜欢安静、有姿态的相处，不需要一直热闹。",
+          "b": "我喜欢明显互动，能聊天、回应、把气氛叫醒。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -1,
+              "b": 1
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.5,
+              "b": 0.7
+            }
+          ]
+        },
+        {
+          "id": "bird_SQ02",
+          "sceneId": "bird_SQ02",
+          "a": "我更像需要一点独立水面和留白的鸟。",
+          "b": "我更像会贴近熟人、等着被偏爱的小鸟。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "bird_SQ03",
+          "sceneId": "bird_SQ03",
+          "a": "我更适合少数人懂我的安静，不一定要成群。",
+          "b": "我喜欢结伴、群体回应，大家在一起会更开心。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "social",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "bird_SQ04",
+          "sceneId": "bird_SQ04",
+          "a": "我的节奏更像慢慢游、稳稳走，不急着扑腾。",
+          "b": "我的节奏更像突然飞起来，话题和行动都很轻快。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -1,
+              "b": 1
+            },
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -0.2,
+              "b": 0.5
+            }
+          ]
+        },
+        {
+          "id": "bird_SQ05",
+          "sceneId": "bird_SQ05",
+          "a": "关系里我看重体面、仪式感和漂亮秩序。",
+          "b": "关系里我看重轻松、可爱和日常小快乐。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": 1,
+              "b": -0.8
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.7,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "bird_SQ06",
+          "sceneId": "bird_SQ06",
+          "a": "我会被独特、有审美、有边界的人吸引。",
+          "b": "我会被亲切、软萌、很好靠近的人吸引。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": 1,
+              "b": -0.5
+            },
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -0.5,
+              "b": 0.9
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.4,
+              "b": 0.8
+            }
+          ]
+        },
+        {
+          "id": "bird_SQ07",
+          "sceneId": "bird_SQ07",
+          "a": "我表达喜欢会比较克制，更多靠姿态和稳定出现。",
+          "b": "我表达喜欢会很明显，撒娇、分享、招呼都自然。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -1,
+              "b": 1
+            },
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -0.2,
+              "b": 0.7
+            }
+          ]
+        },
+        {
+          "id": "bird_SQ08",
+          "sceneId": "bird_SQ08",
+          "a": "遇到新关系，我会先观察对方是不是值得靠近。",
+          "b": "遇到新关系，我会先释放友好信号，把距离拉近。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -0.8,
+              "b": 0.9
+            },
+            {
+              "weight": 1,
+              "axis": "social",
+              "a": -0.4,
+              "b": 0.7
+            }
+          ]
+        },
+        {
+          "id": "bird_SQ09",
+          "sceneId": "bird_SQ09",
+          "a": "我的魅力更像安静高级、和别人不太一样。",
+          "b": "我的魅力更像活泼明亮，一出现就让人想互动。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": 1,
+              "b": -0.2
+            },
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -0.4,
+              "b": 1
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.4,
+              "b": 0.9
+            }
+          ]
+        },
+        {
+          "id": "bird_SQ10",
+          "sceneId": "bird_SQ10",
+          "a": "我的鸟鸟核心更像优雅、有边界、慢慢建立信任。",
+          "b": "我的鸟鸟核心更像可爱、结伴、把生活过得有声有色。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -0.7,
+              "b": 0.9
+            },
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -0.7,
+              "b": 0.8
+            },
+            {
+              "weight": 1,
+              "axis": "social",
+              "a": -0.4,
+              "b": 0.9
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.4,
+              "b": 0.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "familyId": "fox",
+      "familyName": "狐系",
+      "tier": "B",
+      "image": "./assets/animals/transparent/fox/fox_hero_transparent.png",
+      "axes": {
+        "attach": "分寸/靠近",
+        "expression": "暗示/明牌",
+        "pace": "观察/出招",
+        "goal": "感受/策略",
+        "social": "小圈/多人",
+        "play": "认真/玩乐"
+      },
+      "subtypes": [
+        {
+          "id": "fox_red_fox",
+          "name": "赤狐",
+          "keywords": [
+            "机敏",
+            "会互动",
+            "城市感"
+          ],
+          "summary": "聪明、灵活、会读空气，喜欢有来有回的关系。",
+          "image": "./assets/subtype_heroes/transparent/fox_red_fox_hero_transparent.png",
+          "vector": {
+            "attach": 0.1,
+            "expression": 0.6,
+            "pace": 0.8,
+            "goal": 0.8,
+            "social": -0.2,
+            "play": 0.7
+          }
+        },
+        {
+          "id": "fox_fennec",
+          "name": "耳廓狐",
+          "keywords": [
+            "灵巧",
+            "可爱",
+            "敏感"
+          ],
+          "summary": "敏锐又可爱，能听见很多细节，也需要轻快回应。",
+          "image": "./assets/subtype_heroes/transparent/fox_fennec_hero_transparent.png",
+          "vector": {
+            "attach": 0.8,
+            "expression": 1.1,
+            "pace": 0.9,
+            "goal": -0.3,
+            "social": 0.4,
+            "play": 1.5
+          }
+        },
+        {
+          "id": "fox_arctic_fox",
+          "name": "北极狐",
+          "keywords": [
+            "冷静",
+            "适应强",
+            "留白"
+          ],
+          "summary": "冷静、适应力强，喜欢清爽、有边界的聪明关系。",
+          "image": "./assets/subtype_heroes/transparent/fox_arctic_fox_hero_transparent.png",
+          "vector": {
+            "attach": -0.6,
+            "expression": -0.6,
+            "pace": -1,
+            "goal": 0.7,
+            "social": -0.8,
+            "play": -0.2
+          }
+        },
+        {
+          "id": "fox_silver_fox",
+          "name": "银狐",
+          "keywords": [
+            "漂亮",
+            "克制",
+            "高级感"
+          ],
+          "summary": "克制有审美，关系里讲究分寸、策略和互相欣赏。",
+          "image": "./assets/subtype_heroes/transparent/fox_silver_fox_hero_transparent.png",
+          "vector": {
+            "attach": -0.4,
+            "expression": -0.1,
+            "pace": 0.3,
+            "goal": 1.2,
+            "social": -0.6,
+            "play": 0.2
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "fox_SQ01",
+          "sceneId": "fox_SQ01",
+          "a": "我喜欢先观察，不急着把底牌交出去。",
+          "b": "我如果感兴趣，会主动靠近并留下明显信号。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -0.8,
+              "b": 1
+            },
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -0.4,
+              "b": 0.7
+            }
+          ]
+        },
+        {
+          "id": "fox_SQ02",
+          "sceneId": "fox_SQ02",
+          "a": "我更会用暗示、眼神、细节表达在意。",
+          "b": "我更愿意明牌，把想法说清楚。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -1,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "fox_SQ03",
+          "sceneId": "fox_SQ03",
+          "a": "我喜欢在熟悉领域里保持漂亮姿态。",
+          "b": "我喜欢突然出招，试试新路线和新玩法。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -0.6,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "fox_SQ04",
+          "sceneId": "fox_SQ04",
+          "a": "我更在意氛围和感受，不想太算计。",
+          "b": "我会自然分析局面，关系里也需要聪明配合。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": -0.8,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "fox_SQ05",
+          "sceneId": "fox_SQ05",
+          "a": "我更适合少数聪明人之间的默契。",
+          "b": "我可以在热闹场合穿梭，享受轻巧互动。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "social",
+              "a": -1,
+              "b": 0.8
+            }
+          ]
+        },
+        {
+          "id": "fox_SQ06",
+          "sceneId": "fox_SQ06",
+          "a": "我偏克制漂亮，不会一直卖萌。",
+          "b": "我有很灵巧可爱的一面，会故意逗对方。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.7,
+              "b": 1
+            }
+          ]
+        },
+        {
+          "id": "fox_SQ07",
+          "sceneId": "fox_SQ07",
+          "a": "我会被边界清楚、审美在线的人吸引。",
+          "b": "我会被反应快、会接招、能一起玩的人吸引。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": 0.8,
+              "b": 0.2
+            },
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -0.3,
+              "b": 0.8
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.3,
+              "b": 0.9
+            }
+          ]
+        },
+        {
+          "id": "fox_SQ08",
+          "sceneId": "fox_SQ08",
+          "a": "不确定对方心意时，我会先后退一步看反应。",
+          "b": "不确定对方心意时，我会丢一个明显线索试探。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -0.8,
+              "b": 0.7
+            },
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -0.5,
+              "b": 0.9
+            }
+          ]
+        },
+        {
+          "id": "fox_SQ09",
+          "sceneId": "fox_SQ09",
+          "a": "我的聪明更像冷静适应、保留余地。",
+          "b": "我的聪明更像灵活出招、快速打开局面。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -0.8,
+              "b": 1
+            },
+            {
+              "weight": 1,
+              "axis": "goal",
+              "a": 0.6,
+              "b": 0.8
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.4,
+              "b": 0.8
+            }
+          ]
+        },
+        {
+          "id": "fox_SQ10",
+          "sceneId": "fox_SQ10",
+          "a": "我的狐系核心更像漂亮克制、边界和策略。",
+          "b": "我的狐系核心更像机灵可爱、主动互动和新鲜感。",
+          "impacts": [
+            {
+              "weight": 1,
+              "axis": "attach",
+              "a": -0.7,
+              "b": 0.7
+            },
+            {
+              "weight": 1,
+              "axis": "expression",
+              "a": -0.4,
+              "b": 0.9
+            },
+            {
+              "weight": 1,
+              "axis": "pace",
+              "a": -0.4,
+              "b": 0.8
+            },
+            {
+              "weight": 1,
+              "axis": "play",
+              "a": -0.3,
+              "b": 0.9
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

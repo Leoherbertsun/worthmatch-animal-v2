@@ -1,0 +1,130 @@
+{
+  "name": "WorthMatch ABTI v2 main-class scoring config",
+  "temperature": 1.08,
+  "dimensionWeights": {
+    "D1": 1,
+    "D2": 1.08,
+    "D3": 1.12,
+    "D4": 0.95,
+    "D5": 1,
+    "D6": 0.92,
+    "D7": 1.05,
+    "D8": 1,
+    "D9": 1.08,
+    "D10": 0.92
+  },
+  "rawWeights": {
+    "trait": 1,
+    "scene": 0.18,
+    "prior": 0.16,
+    "neutralRouting": 1
+  },
+  "neutralRouting": {
+    "vectorMagnitudeBelow": 1.35,
+    "dominanceBelow": 0.22,
+    "boost": {
+      "cat": 0.2,
+      "rabbit": 0.18,
+      "cow": 0.14,
+      "bear": 0.12,
+      "penguin": 0.12,
+      "dog": 0.1,
+      "sheep": 0.1,
+      "alpaca": -0.28,
+      "hedgehog": -0.14,
+      "lion": -0.18,
+      "tiger": -0.18
+    }
+  },
+  "sceneAnimalWeights": {
+    "food": {
+      "dog": 0.7,
+      "cat": 0.45,
+      "cow": 0.7,
+      "bear": 0.65,
+      "penguin": 0.65,
+      "pig": 0.55,
+      "otter": 0.35,
+      "bird": 0.24
+    },
+    "study": {
+      "owl": 0.9,
+      "eagle": 0.8,
+      "cat": 0.45,
+      "dog": 0.4,
+      "penguin": 0.45,
+      "fox": 0.35
+    },
+    "sports": {
+      "dog": 0.75,
+      "horse": 0.8,
+      "eagle": 0.7,
+      "wolf": 0.6,
+      "tiger": 0.35,
+      "lion": 0.3
+    },
+    "city": {
+      "fox": 0.75,
+      "squirrel": 0.75,
+      "horse": 0.55,
+      "ferret": 0.55,
+      "bird": 0.45,
+      "cat": 0.35,
+      "rabbit": 0.3
+    },
+    "gaming": {
+      "cat": 0.65,
+      "hamster": 0.65,
+      "penguin": 0.55,
+      "alpaca": 0.28,
+      "otter": 0.35,
+      "owl": 0.25
+    },
+    "culture": {
+      "cat": 0.75,
+      "deer": 0.55,
+      "owl": 0.65,
+      "fox": 0.5,
+      "rabbit": 0.42,
+      "whale": 0.35
+    },
+    "project": {
+      "eagle": 0.82,
+      "wolf": 0.72,
+      "horse": 0.62,
+      "fox": 0.52,
+      "dog": 0.45,
+      "lion": 0.28
+    },
+    "emotional": {
+      "cat": 0.62,
+      "dog": 0.72,
+      "deer": 0.7,
+      "whale": 0.62,
+      "bear": 0.52,
+      "rabbit": 0.5,
+      "capybara": 0.42
+    },
+    "routine": {
+      "cow": 0.78,
+      "bear": 0.72,
+      "penguin": 0.72,
+      "rabbit": 0.58,
+      "dog": 0.52,
+      "sheep": 0.5,
+      "bird": 0.36
+    },
+    "party": {
+      "bird": 0.86,
+      "dolphin": 0.75,
+      "dog": 0.48,
+      "otter": 0.45
+    }
+  },
+  "tierLabels": {
+    "S": "高认领度主类",
+    "A": "高承载主类",
+    "B": "鲜明气质主类",
+    "C": "特色小众主类"
+  }
+}

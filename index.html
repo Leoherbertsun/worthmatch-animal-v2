@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WorthMatch ABTI v2 主动物测试</title>
+    <link rel="stylesheet" href="./styles.css?v=20260504h" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section id="startView" class="view start-view">
+        <div class="hero-copy">
+          <p class="eyebrow">WorthMatch ABTI v2</p>
+          <h1>测你的主动物搭子类型</h1>
+          <p class="lead">
+            这一版只判断大类动物，不做具体品种。完成后会得到主动物、两个副倾向、适合场景和结果稳定度。
+          </p>
+          <div class="start-actions">
+            <button id="startButton" class="primary-button" type="button">开始测试</button>
+            <button id="resumeButton" class="secondary-button" type="button">继续上次</button>
+          </div>
+        </div>
+        <div class="hero-stage">
+          <div class="animal-orbit" id="heroOrbit"></div>
+        </div>
+      </section>
+
+      <section id="testView" class="view test-view hidden">
+        <div class="test-topbar">
+          <div>
+            <p id="sectionText" class="eyebrow">核心量表</p>
+            <strong id="progressText">1 / 44</strong>
+          </div>
+          <button id="resetButton" class="ghost-button" type="button">重来</button>
+        </div>
+        <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+        <div class="test-layout">
+          <aside class="scene-panel">
+            <img id="questionScene" alt="" />
+          </aside>
+          <article id="questionCard" class="question-card"></article>
+        </div>
+      </section>
+
+      <section id="resultView" class="view result-view hidden">
+        <div class="result-hero">
+          <div>
+            <p class="eyebrow">你的主动物结果</p>
+            <h1 id="resultTitle">主动物</h1>
+            <p id="resultSubtitle" class="lead"></p>
+            <div id="keywordList" class="chip-row"></div>
+          </div>
+          <div class="result-image-wrap">
+            <img id="mainAnimalImage" alt="" />
+          </div>
+        </div>
+
+        <div class="result-grid">
+          <section class="panel">
+            <h2>主类权重</h2>
+            <div id="animalWeights" class="weight-list"></div>
+          </section>
+          <section class="panel">
+            <h2>适合场景</h2>
+            <div id="sceneList" class="chip-row"></div>
+            <p id="sceneNote" class="panel-note"></p>
+          </section>
+          <section class="panel">
+            <h2>10 维画像</h2>
+            <div id="traitBars" class="trait-list"></div>
+          </section>
+          <section class="panel">
+            <h2>结果稳定度</h2>
+            <div id="confidenceBlock"></div>
+          </section>
+        </div>
+
+        <section class="panel future-panel">
+          <h2>后续可继续细分</h2>
+          <p id="futureSubtypes" class="panel-note"></p>
+        </section>
+
+        <div class="result-actions">
+          <button id="continueSubtypeButton" class="primary-button" type="button">继续细分测试</button>
+          <button id="restartButton" class="primary-button" type="button">重新测试</button>
+        </div>
+      </section>
+
+      <section id="loginView" class="view login-view hidden">
+        <div class="login-panel">
+          <p class="eyebrow">WorthMatch Login Demo</p>
+          <h1>模拟注册后继续细分</h1>
+          <p class="lead">
+            这里先不做真实登录。点击继续后，会进入细分测试中心，并默认推荐你刚才测出的主动物。
+          </p>
+          <div class="login-preview" id="loginPreview"></div>
+          <div class="start-actions">
+            <button id="fakeLoginButton" class="primary-button" type="button">模拟登录并继续</button>
+            <button id="backToResultButton" class="secondary-button" type="button">返回结果</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="subtypeHubView" class="view subtype-hub-view hidden">
+        <div class="hub-header">
+          <div>
+            <p class="eyebrow">Post-login Subtype Lab</p>
+            <h1>选择一个主动物继续细分</h1>
+            <p class="lead">细分只开放适合继续拆的主类；低频动物先保留大类结果。这里可以直接试测开放主类，也可以查看全部细分题。</p>
+          </div>
+          <button id="hubBackButton" class="secondary-button" type="button">返回主结果</button>
+        </div>
+        <div id="recommendedSubtype" class="recommended-panel"></div>
+        <div id="subtypeFamilyGrid" class="family-grid"></div>
+        <section class="panel question-directory-panel">
+          <div class="directory-header">
+            <div>
+              <h2>全部细分题目</h2>
+              <p class="panel-note">用于检查当前开放主类的细分题库是否完整。</p>
+            </div>
+            <button id="toggleQuestionDirectoryButton" class="ghost-button" type="button">展开题库</button>
+          </div>
+          <div id="questionDirectory" class="question-directory hidden"></div>
+        </section>
+      </section>
+
+      <section id="subtypeTestView" class="view subtype-test-view hidden">
+        <div class="test-topbar">
+          <div>
+            <p id="subtypeSectionText" class="eyebrow">细分测试</p>
+            <strong id="subtypeProgressText">1 / 10</strong>
+          </div>
+          <button id="exitSubtypeButton" class="ghost-button" type="button">退出</button>
+        </div>
+        <div class="progress-track"><div id="subtypeProgressBar" class="progress-bar"></div></div>
+        <div class="test-layout">
+          <aside class="scene-panel subtype-scene-panel">
+            <img id="subtypeScene" alt="" />
+            <img id="subtypeAnimalImage" class="subtype-animal-float" alt="" />
+          </aside>
+          <article id="subtypeQuestionCard" class="question-card"></article>
+        </div>
+      </section>
+
+      <section id="subtypeResultView" class="view subtype-result-view hidden">
+        <div class="result-hero">
+          <div>
+            <p id="subtypeResultEyebrow" class="eyebrow">细分结果</p>
+            <h1 id="subtypeResultTitle">细分类型</h1>
+            <p id="subtypeResultSubtitle" class="lead"></p>
+            <div id="subtypeKeywordList" class="chip-row"></div>
+          </div>
+          <div class="result-image-wrap">
+            <img id="subtypeResultImage" alt="" />
+          </div>
+        </div>
+        <div class="result-grid">
+          <section class="panel">
+            <h2>小类权重</h2>
+            <div id="subtypeWeights" class="weight-list"></div>
+          </section>
+          <section class="panel">
+            <h2>微维度</h2>
+            <div id="microBars" class="trait-list"></div>
+          </section>
+        </div>
+        <div class="result-actions">
+          <button id="retrySubtypeButton" class="primary-button" type="button">重测这个主类</button>
+          <button id="backToSubtypeHubButton" class="secondary-button" type="button">回到细分中心</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js?v=20260504i"></script>
+  </body>
+</html>
